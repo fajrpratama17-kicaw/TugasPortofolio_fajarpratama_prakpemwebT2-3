@@ -1,0 +1,32 @@
+.tengah {
+    text-align: center;
+    width: 100%;
+}
+
+.img-bulat {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.skill-list {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.kartu-skill {
+    width: 16%; 
+    margin: 10px auto;
+}
+
+.kartu-skill p {
+    font-family: 'comic sans ms';
+    font-weight: 800;
+    font-size: 18px;
+    text-align: center;
+    color: #364f6b;
+}
